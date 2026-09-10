@@ -1,6 +1,8 @@
 import { ExternalLink, Mail } from 'lucide-react';
+import LinkedinIcon from './LinkedinIcon.jsx';
+import WhatsappIcon from './WhatsappIcon.jsx';
 import { profile } from '../data/profile.js';
-import gmailLink from '../utils/mail.js';
+import mailtoLink from '../utils/mail.js';
 
 export default function Footer() {
   return (
@@ -11,7 +13,13 @@ export default function Footer() {
           <a href={profile.github} target="_blank" rel="noreferrer" aria-label="GitHub profile">
             <ExternalLink size={18} />
           </a>
-          <a href={gmailLink(profile.email, 'Hello Mohamad')} target="_blank" rel="noreferrer noopener" aria-label="Email Mohamad">
+          <a href={profile.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn profile">
+            <LinkedinIcon size={18} />
+          </a>
+          <a href={profile.whatsapp} target="_blank" rel="noreferrer" aria-label="WhatsApp">
+            <WhatsappIcon size={18} />
+          </a>
+          <a href={mailtoLink(profile.email, 'Hello Mohamad')} aria-label="Email Mohamad">
             <Mail size={18} />
           </a>
         </div>

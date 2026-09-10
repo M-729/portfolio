@@ -5,14 +5,14 @@ export default function HireMe() {
   return (
     <section className="sectionPadding hireMe">
       <div className="container hireBox">
-        <div>
+        <div data-aos="fade-right">
           <span className="sectionTag">Why Hire Me</span>
           <h2>Simple code, strong learning mindset, and attention to user experience.</h2>
           <a className="primaryBtn" href="#contact">
             Let’s Talk <ArrowRight size={18} />
           </a>
         </div>
-        <ul>
+        <ul data-aos="fade-left" data-aos-delay="150">
           {hireReasons.map((reason) => (
             <li key={reason}>
               <Check size={18} /> {reason}

@@ -1,11 +1,9 @@
-export function gmailLink(email, subject = '', body = '') {
+export function mailtoLink(email, subject = '', body = '') {
   const params = new URLSearchParams();
-  if (email) params.set('to', email);
-  if (subject) params.set('su', subject);
+  if (subject) params.set('subject', subject);
   if (body) params.set('body', body);
-  params.set('view', 'cm');
-  params.set('fs', '1');
-  return `https://mail.google.com/mail/?${params.toString()}`;
+  const query = params.toString();
+  return `mailto:${email}${query ? `?${query}` : ''}`;
 }
 
-export default gmailLink;
+export default mailtoLink;

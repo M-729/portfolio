@@ -5,11 +5,20 @@ export default function Skills() {
   return (
     <section id="skills" className="sectionPadding skills">
       <div className="container">
-        <span className="sectionTag">Skills</span>
-        <h2 className="sectionTitle centerTitle">Technical and professional strengths.</h2>
+        <span className="sectionTag" data-aos="fade-up">
+          Skills
+        </span>
+        <h2 className="sectionTitle centerTitle" data-aos="fade-up">
+          Technical and professional strengths.
+        </h2>
         <div className="skillGrid">
-          {skillGroups.map((group) => (
-            <article className="skillCard" key={group.title}>
+          {skillGroups.map((group, index) => (
+            <article
+              className="skillCard"
+              key={group.title}
+              data-aos="fade-up"
+              data-aos-delay={(index % 4) * 100}
+            >
               <h3>{group.title}</h3>
               <ul>
                 {group.skills.map((skill) => (

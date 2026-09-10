@@ -5,11 +5,17 @@ export default function Projects() {
   return (
     <section id="projects" className="sectionPadding projects">
       <div className="container">
-        <span className="sectionTag">Selected Work</span>
-        <h2 className="sectionTitle centerTitle">Projects that show my development journey.</h2>
+        <span className="sectionTag" data-aos="fade-up">
+          My Work
+        </span>
+        <h2 className="sectionTitle centerTitle" data-aos="fade-up">
+          Projects that show my development journey.
+        </h2>
         <div className="projectsGrid">
-          {projects.map((project) => (
-            <ProjectCard project={project} key={project.name} />
+          {projects.map((project, index) => (
+            <div key={project.name} data-aos="fade-up" data-aos-delay={(index % 3) * 100}>
+              <ProjectCard project={project} />
+            </div>
           ))}
         </div>
       </div>

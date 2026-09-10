@@ -1,7 +1,7 @@
 import { Menu, X } from 'lucide-react';
 import { useState } from 'react';
 import { navLinks, profile } from '../data/profile.js';
-import gmailLink from '../utils/mail.js';
+import mailtoLink from '../utils/mail.js';
 
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
@@ -10,7 +10,7 @@ export default function Header() {
     <header className="header">
       <nav className="nav container">
         <a href="#home" className="logo" aria-label="Go to home section">
-          <span>M</span>A
+          <img src={profile.photo} alt={profile.name} />
         </a>
 
         <button
@@ -27,7 +27,7 @@ export default function Header() {
               {link.label}
             </a>
           ))}
-          <a className="navCta" href={gmailLink(profile.email, 'Hiring Inquiry')} target="_blank" rel="noreferrer noopener">
+          <a className="navCta" href={mailtoLink(profile.email, 'Hiring Inquiry')}>
             Hire Me
           </a>
         </div>
