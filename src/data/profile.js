@@ -149,6 +149,16 @@ export const projects = [
     live: 'https://eatwise-mealplanner.vercel.app/',
   },
   {
+    name: 'Wholesale Accounting System',
+    type: 'Team Project',
+    description:
+      'A full-stack Django application for wholesale business operations: purchasing, inventory, sales, payments, and an accrual-basis double-entry general ledger, built with a 4-person team from a business requirements document.',
+    tech: ['Django', 'PostgreSQL', 'PL/pgSQL'],
+    image: '/projects/wholesale.png',
+    live: 'https://wams-web.onrender.com/',
+    github: 'https://github.com/M-729/Wholesale-Django',
+  },
+  {
     name: 'Aurum',
     type: 'Next.js Platform',
     description:
@@ -166,16 +176,6 @@ export const projects = [
     tech: ['Vue.js', 'TypeScript', 'Fastify', 'REST APIs', 'Maps API'],
     image: '/projects/blood-donation.png',
     github: 'https://github.com/M-729/Blood-donation-web',
-  },
-  {
-    name: 'Wholesale Accounting System',
-    type: 'Team Project',
-    description:
-      'A full-stack Django application for wholesale business operations: purchasing, inventory, sales, payments, and an accrual-basis double-entry general ledger, built with a 4-person team from a business requirements document.',
-    tech: ['Django', 'PostgreSQL', 'PL/pgSQL'],
-    image: '/projects/wholesale.png',
-    live: 'https://wams-web.onrender.com/',
-    github: 'https://github.com/M-729/Wholesale-Django',
   },
   {
     name: 'RentHub',
