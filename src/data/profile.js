@@ -140,6 +140,16 @@ export const education = [
 
 export const projects = [
   {
+    name: 'TalentIQ',
+    type: 'AI-Powered ATS',
+    description:
+      'A full-stack applicant tracking system managing the recruitment lifecycle from job publishing and candidate applications to AI-assisted CV screening, hiring pipelines, interviews, assessments, offers, and final hiring decisions. Integrated Groq AI, Google Calendar/Meet, secure email workflows, Cloudflare R2, JWT authentication, and role-based access.',
+    tech: ['React', 'TypeScript', 'Node.js', 'Express', 'MongoDB', 'Groq AI'],
+    image: '/projects/talentiq.png',
+    live: 'https://talent-iq-msh.vercel.app/',
+    github: 'https://github.com/M-729/TalentIQ',
+  },
+  {
     name: 'EatWise',
     type: 'MERN Project',
     description:
@@ -169,15 +179,6 @@ export const projects = [
     github: 'https://github.com/M-729/event-ticket',
   },
   {
-    name: 'Blood Donation Web',
-    type: 'Team Project',
-    description:
-      'A full-stack blood donation platform supporting donor and recipient management, blood donation requests, appointment booking, and interactive maps for locating donation centers and users. Built RESTful APIs and a responsive, user-friendly interface.',
-    tech: ['Vue.js', 'TypeScript', 'Fastify', 'REST APIs', 'Maps API'],
-    image: '/projects/blood-donation.png',
-    github: 'https://github.com/M-729/Blood-donation-web',
-  },
-  {
     name: 'RentHub',
     type: 'Backend API',
     description:
@@ -194,6 +195,15 @@ export const projects = [
     tech: ['HTML', 'CSS', 'JavaScript', 'UX Forms'],
     image: '/projects/checkout-flow.png',
     github: 'https://github.com/M-729/Checkout--Flow-project',
+  },
+  {
+    name: 'Blood Donation Web',
+    type: 'Team Project',
+    description:
+      'A full-stack blood donation platform supporting donor and recipient management, blood donation requests, appointment booking, and interactive maps for locating donation centers and users. Built RESTful APIs and a responsive, user-friendly interface.',
+    tech: ['Vue.js', 'TypeScript', 'Fastify', 'REST APIs', 'Maps API'],
+    image: '/projects/blood-donation.png',
+    github: 'https://github.com/M-729/Blood-donation-web',
   },
 ];
 
